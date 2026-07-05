@@ -1,0 +1,9 @@
+xushu:
+  dashscope:
+    api-key:
+  websearch:
+    api-key:
+
+file:
+  local:
+    store-path: data/files
